@@ -1,0 +1,40 @@
+{
+  "name": "chartmaker",
+  "version": "1.2.0",
+  "description": "SVG 动态图表库 - 支持柱状图、折线图、饼图、雷达图，可通过 CLI 从 CSV 生成静态 SVG",
+  "main": "chartlib.js",
+  "bin": {
+    "chartmaker": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node cli.js --help"
+  },
+  "keywords": [
+    "svg",
+    "chart",
+    "graph",
+    "visualization",
+    "bar-chart",
+    "line-chart",
+    "csv",
+    "cli"
+  ],
+  "author": "ChartLib Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chartlib"
+  },
+  "files": [
+    "chartlib.js",
+    "cli.js",
+    "index.html",
+    "styles.css",
+    "demo.js",
+    "README.md"
+  ]
+}

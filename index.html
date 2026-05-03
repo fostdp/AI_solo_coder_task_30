@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVG 动态图表演示 | ChartLib</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">
+        <span class="icon">📊</span>
+        ChartLib - SVG 动态图表演示库
+      </h1>
+      <p class="subtitle">轻量级、原生 JS 实现，支持柱状图、折线图、饼图、雷达图切换，平滑动画过渡</p>
+    </header>
+
+    <div class="main-content">
+      <div class="control-panel">
+        <div class="panel-title">控制面板</div>
+        <div class="type-selector">
+          <button class="type-btn active" data-type="bar">柱状图</button>
+          <button class="type-btn" data-type="line">折线图</button>
+          <button class="type-btn" data-type="pie">饼图</button>
+          <button class="type-btn" data-type="radar">雷达图</button>
+        </div>
+        <div class="button-group">
+          <button id="refreshData" class="btn btn-secondary">
+            <span class="btn-icon">🎲</span>
+            刷新数据
+          </button>
+          <button id="exportSVG" class="btn btn-success">
+            <span class="btn-icon">💾</span>
+            导出 SVG
+          </button>
+        </div>
+        <div class="info-box">
+          <div class="info-label">当前类型</div>
+          <div id="currentType" class="info-value">柱状图</div>
+        </div>
+        <div class="info-box">
+          <div class="info-label">数据点数</div>
+          <div id="dataCount" class="info-value">0</div>
+        </div>
+      </div>
+
+      <div class="chart-section">
+        <div class="chart-header">
+          <h2>月度销售数据演示</h2>
+          <span class="chart-type-badge" id="typeBadge">柱状图</span>
+        </div>
+        <div class="chart-container" id="chartContainer"></div>
+        <div class="data-preview">
+          <div class="preview-title">当前数据</div>
+          <div id="dataTable" class="data-table"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="code-section">
+      <div class="code-header">
+        <h3>使用示例</h3>
+        <button class="copy-btn" id="copyCode">复制代码</button>
+      </div>
+      <pre class="code-block"><code>// 1. 引入库
+import ChartLib from './chartlib.js';
+
+// 2. 准备数据
+const data = {
+  labels: ['1月', '2月', '3月', '4月', '5月', '6月'],
+  values: [65, 42, 78, 55, 90, 68]
+};
+
+// 3. 创建图表
+const chart = new ChartLib({
+  container: '#chartContainer',
+  width: 800,
+  height: 400,
+  type: 'bar',  // 'bar' | 'line' | 'pie' | 'radar'
+  data: data,
+  options: {
+    title: '月度销售数据',
+    animate: true,
+    duration: 600,
+    colors: ['#FF5722', '#2196F3', '#4CAF50'],
+    showGrid: true,
+    showLabels: true,
+    showValues: true
+  }
+});
+
+// 4. 动态更新
+chart.setType('line');           // 切换到折线图
+chart.setType('pie');            // 切换到饼图
+chart.setType('radar');          // 切换到雷达图
+chart.updateData(newData);       // 更新数据
+const svgString = chart.getSVG(); // 导出 SVG</code></pre>
+    </div>
+
+    <div class="api-section">
+      <h3>📚 API 参考</h3>
+      <div class="api-grid">
+        <div class="api-item">
+          <div class="api-name">new ChartLib(config)</div>
+          <div class="api-desc">创建新图表实例</div>
+        </div>
+        <div class="api-item">
+          <div class="api-name">.setType(type)</div>
+          <div class="api-desc">切换图表类型: 'bar' | 'line' | 'pie' | 'radar'</div>
+        </div>
+        <div class="api-item">
+          <div class="api-name">.updateData(data)</div>
+          <div class="api-desc">更新图表数据</div>
+        </div>
+        <div class="api-item">
+          <div class="api-name">.render()</div>
+          <div class="api-desc">手动触发重新渲染</div>
+        </div>
+        <div class="api-item">
+          <div class="api-name">.getSVG()</div>
+          <div class="api-desc">导出 SVG 字符串</div>
+        </div>
+        <div class="api-item">
+          <div class="api-name">.destroy()</div>
+          <div class="api-desc">销毁图表实例</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>ChartLib v1.2.0 | 原生 JS SVG 图表库 | 支持 Node.js CLI 导出</p>
+    </footer>
+  </div>
+
+  <script src="chartlib.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

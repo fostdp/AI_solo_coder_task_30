@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5722;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FF5722;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" fill="#fafafa" rx="4" />
+  <text x="400" y="30" text-anchor="middle" fill="#333" font-size="18" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">能力分析雷达图</text>
+  <polygon points="372,200 382.54228554795543,178.10871849089517 406.2305861507768,172.70201845890892 425.2271283012677,187.85125530470836 425.2271283012677,212.1487446952916 406.2305861507768,227.29798154109108 382.5422855479555,221.89128150910483" fill="none" stroke="#e0e0e0" stroke-width="1" />
+  <text x="367" y="200" text-anchor="end" fill="#999" font-size="10" font-family="system-ui, -apple-system, sans-serif">18</text>
+  <polygon points="344,200 365.0845710959109,156.21743698179034 412.4611723015536,145.40403691781788 450.45425660253545,175.70251060941675 450.45425660253545,224.29748939058322 412.4611723015536,254.59596308218212 365.084571095911,243.7825630182097" fill="none" stroke="#e0e0e0" stroke-width="1" />
+  <text x="339" y="200" text-anchor="end" fill="#999" font-size="10" font-family="system-ui, -apple-system, sans-serif">36</text>
+  <polygon points="316,200 347.62685664386635,134.3261554726855 418.6917584523304,118.10605537672681 475.6813849038032,163.5537659141251 475.68138490380323,236.44623408587486 418.69175845233036,281.8939446232732 347.6268566438664,265.67384452731454" fill="none" stroke="#e0e0e0" stroke-width="1" />
+  <text x="311" y="200" text-anchor="end" fill="#999" font-size="10" font-family="system-ui, -apple-system, sans-serif">54</text>
+  <polygon points="288,200 330.16914219182183,112.43487396358069 424.9223446031072,90.80807383563575 500.9085132050709,151.40502121883347 500.90851320507096,248.59497878116647 424.92234460310715,309.19192616436425 330.1691421918219,287.5651260364194" fill="none" stroke="#e0e0e0" stroke-width="1" />
+  <text x="283" y="199.99999999999997" text-anchor="end" fill="#999" font-size="10" font-family="system-ui, -apple-system, sans-serif">72</text>
+  <polygon points="260,199.99999999999997 312.71142773977726,90.54359245447586 431.152930753884,63.510092294544705 526.1356415063386,139.25627652354186 526.1356415063387,260.7437234764581 431.152930753884,336.4899077054553 312.7114277397774,309.4564075455242" fill="none" stroke="#e0e0e0" stroke-width="1" />
+  <text x="255" y="199.99999999999997" text-anchor="end" fill="#999" font-size="10" font-family="system-ui, -apple-system, sans-serif">90</text>
+  <line x1="400" y1="200" x2="260" y2="199.99999999999997" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="312.71142773977726" y2="90.54359245447586" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="431.152930753884" y2="63.510092294544705" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="526.1356415063386" y2="139.25627652354186" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="526.1356415063387" y2="260.7437234764581" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="431.152930753884" y2="336.4899077054553" stroke="#e0e0e0" stroke-width="1" />
+  <line x1="400" y1="200" x2="312.7114277397774" y2="309.4564075455242" stroke="#e0e0e0" stroke-width="1" />
+  <polygon points="298.8888888888889,200 359.2653329452294,148.92034314542207 426.9992066533661,81.70874665527205 477.0828920316514,162.8788356532756 526.1356415063387,260.7437234764581 423.53776990293454,303.1257080441218 319.50053891557246,300.9431314030945" fill="#FF5722" fill-opacity="0.2" stroke="#FF5722" stroke-width="2" />
+  <circle cx="298.8888888888889" cy="200" r="5" fill="white" stroke="#FF5722" stroke-width="3" />
+  <text x="298.8888888888889" y="185" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">65</text>
+  <circle cx="359.2653329452294" cy="148.92034314542207" r="5" fill="white" stroke="#2196F3" stroke-width="3" />
+  <text x="370.9928051822498" y="139.56799611754107" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">42</text>
+  <circle cx="426.9992066533661" cy="81.70874665527205" r="5" fill="white" stroke="#4CAF50" stroke-width="3" />
+  <text x="441.6231253360935" y="85.04656066461676" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">78</text>
+  <circle cx="477.0828920316514" cy="162.8788356532756" r="5" fill="white" stroke="#9C27B0" stroke-width="3" />
+  <text x="483.59114811841476" y="176.39336867181188" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">55</text>
+  <circle cx="526.1356415063387" cy="260.7437234764581" r="5" fill="white" stroke="#FF9800" stroke-width="3" />
+  <text x="519.6273854195754" y="274.2582564949944" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">90</text>
+  <circle cx="423.53776990293454" cy="303.1257080441218" r="5" fill="white" stroke="#00BCD4" stroke-width="3" />
+  <text x="408.91385122020716" y="306.4635220534665" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">68</text>
+  <circle cx="319.50053891557246" cy="300.9431314030945" r="5" fill="white" stroke="#E91E63" stroke-width="3" />
+  <text x="307.773066678552" y="291.5907843752135" text-anchor="middle" fill="#333" font-size="11" font-weight="bold" font-family="system-ui, -apple-system, sans-serif">83</text>
+  <text x="235" y="203.99999999999997" text-anchor="middle" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">1月</text>
+  <text x="297.1241826933089" y="74.99780539277512" text-anchor="start" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">2月</text>
+  <text x="436.71595410279184" y="43.136894489999094" text-anchor="start" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">3月</text>
+  <text x="548.6598632038991" y="132.4091830456029" text-anchor="start" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">4月</text>
+  <text x="548.6598632038991" y="275.59081695439704" text-anchor="end" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">5月</text>
+  <text x="436.7159541027918" y="364.8631055100009" text-anchor="end" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">6月</text>
+  <text x="297.124182693309" y="333.00219460722496" text-anchor="end" fill="#666" font-size="12" font-family="system-ui, -apple-system, sans-serif">7月</text>
+</svg>
